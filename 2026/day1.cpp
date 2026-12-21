@@ -42,7 +42,7 @@ int main(int argc, char *argv[]) {
   // multiply together the 3 most common ID values
   std::cout << "part 1 answer: " << computeProduct(sorted) << std::endl;
 
-  // least common IDs (part 1)
+  // least common IDs (part 2)
   std::sort(sorted.begin(), sorted.end(),
             [](const auto &a, const auto &b) { return a.second < b.second; });
 
